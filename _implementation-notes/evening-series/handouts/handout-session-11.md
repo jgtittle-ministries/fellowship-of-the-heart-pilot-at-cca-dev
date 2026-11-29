@@ -48,8 +48,3 @@ that is expected. If it slips, begin again the next day. No streaks.
 **Week four (23–29 Dec):** ______________ Why this one: ______________ ☐
 **Week five (30 Dec–5 Jan):** ______________ Why this one: ______________ ☐
 **Week six (6–12 Jan):** ______________ Why this one: ______________ ☐
-
-## 5. Two sentences of preparation
-
-Before Spiritual Styles on 26 January, in your journal: "One thing I heard that I will act on is
-____." And: "The practice I most wanted to keep was ____, because ____." **Done:** ☐
