@@ -1,36 +1,48 @@
-# Evening 8 — Guiding John Through Any Doubts?
+# Guiding Any Doubts?
 
-*For the parents, the third walk-through. You have just watched it done twice. Now you hold the steps, and John brings the doubt.*
+*For anyone who guides: the parents on 1 December, the teens at Evening 12, a parent at home. Rebuilt 2 December 2026 from the full practice and the Evening 8 debrief.*
 
 ## Before you start
 
-**Who does what.** One of you guides the steps; the other reads the Scripture aloud. One person can do both.
+**Leading this is your practice too.** You listen twice: to the person, and to the Holy Spirit. The steps are the frame. Within them, ask the questions he prompts and do what he shows you: when to go round again, when to slow down, when to stop.
 
-**The verse.** Ask John, "Which verse are you bringing?" It is one he says he believes. Read it from a Bible, not the screen.
+**What we are after.** Doubt is being double-minded: limping between two opinions (1 Kings 18:21). It is an emotional knot, and it ties up the energy we need for hearing and obeying God.
 
-## The four steps (about seven minutes)
+**Who does what.** You guide; a second person may read the verse. Ask, "Which verse are you bringing?" It is one they say they believe. Use a Bible, not a screen.
 
-**1.  Name.** *Reader:* read the verse slowly. *Guide:* "What do you notice? Is there a 'yes, but…'?" Then: "What is the doubt you are holding? Say it in one sentence, as specifically as you can."
+## The four words, the eight steps
 
-**2.  Exaggerate.** *Guide:* "Say it bigger. Say it stronger." He is not agreeing with the doubt; he is bringing it out where the Spirit can meet it.
+**Name**
 
-**3.  Sit.** *Guide:* "What does that feel like? Stay with it." Then wait in silence, about fifteen seconds. Don't fill the quiet.
+1. *Say the truth:* "[Name], hear this: '[the verse].'" Slowly, to them.
+2. "Any doubts?" Wait. If "no" comes fast, once: "Are you sure?"
+3. "What's the doubt? Say it in one plain sentence." Specific: not "I doubt God."
 
-**4.  Re-read.** *Reader:* read the verse again, slowly. *Guide:* "What do you notice this time?" Let him answer. Then: "Thank you."
+**Exaggerate**
+
+4. "Make that doubt bigger. Say it stronger." They are not agreeing with it; they are bringing it into the light.
+
+**Sit**
+
+5. "What do you feel with that doubt?" Then, as the Spirit leads: "Where is it in your body? How big is it? Does it have a color? A sound? A weight?"
+6. "Let that feeling get bigger. Stay with it." Wait in silence. Don't fill it.
+
+**Re-read**
+
+7. "[Name], hear this: '[the verse].'" The same words, slowly.
+8. "Any doubts now?" If some remains, or a new one comes, go round again from step 3. If "no more doubts," close. Never press for it.
+
+**Close.** "Thank you. I'm [name], your brother" (or sister). A short prayer.
+
+## Stop when you hear an accusing voice
+
+An honest doubt is about what God said: "I doubt he hears me about my brother." An accusing voice is about the person, and it condemns: "Who do you think you are?" "This isn't for you." It sounds like a verdict, and it leaves someone smaller and ashamed. **Stop.** Don't make it bigger; don't argue with it. Say over them: "There is therefore now no condemnation for those who are in Christ Jesus" (Romans 8:1). Pray briefly, end there, and tell John.
 
 ## Your part, and only your part
 
-- **Read, listen, re-read.** Don't fix the doubt, explain it, argue it, or teach about it. We are not arguing the doubt; we are bringing it.
-- **Never interrupt the re-read.**
-- **It may not resolve tonight.** That is fine. The naming is our part; the answer is the Spirit's work.
-- **If it goes deeper than tonight can hold:** stop the exaggerating, read the verse once more, sit quietly with him, and close with "Thank you."
-
-## Then the room talks it over (about four minutes)
-
-*Guide, to the room:* "What did you notice about how that went?" Talk about the process, not John's doubt. What was said stays in this room.
-
-## If you get stuck
-
-**Lost your place?** The four words: Name · Exaggerate · Sit · Re-read. **He can't find a doubt?** "I don't notice any right now" is a full answer; read the verse once more and close. **The clock?** The container holder keeps it; you don't need to watch it.
+- **Don't fix, argue or teach.** We are not arguing the doubt; we are bringing it. Never interrupt the re-read.
+- **Pass anytime,** for them and for you. Too much feeling: stop, read the verse, sit quietly, and the Settle Protocol.
+- **It may not resolve tonight.** That is fine. Bigger than the practice (a crisis of faith, a wound underneath): bless the naming, close, and an adult follows up within the week.
+- **A guest asks to go through it?** Welcome it. An adult they trust guides, never a teen.
 
 *"I believe; help my unbelief!" (Mark 9:24)*

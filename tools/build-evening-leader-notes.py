@@ -65,13 +65,13 @@ def first_line(t):
 def slide_info(s):
     frames = {sh.name: sh for sh in s.shapes if sh.has_text_frame}
     num = next((sh.text_frame.text.strip() for sh in s.shapes if sh.has_text_frame
-                and re.fullmatch(r"[A-Z]?\d{1,3}", sh.text_frame.text.strip())), "?")
+                and re.fullmatch(r"[A-Z]?\d{1,3}[a-z]?", sh.text_frame.text.strip())), "?")
     if "TextBox 2" in frames and frames["TextBox 2"].text_frame.text.strip():
         title = first_line(frames["TextBox 2"].text_frame.text)
     else:
         title = next((first_line(sh.text_frame.text) for sh in s.shapes if sh.has_text_frame
                       and sh.name != "SlideNum" and sh.text_frame.text.strip()
-                      and not re.fullmatch(r"[A-Z]?\d{1,3}", sh.text_frame.text.strip())), "(untitled)")
+                      and not re.fullmatch(r"[A-Z]?\d{1,3}[a-z]?", sh.text_frame.text.strip())), "(untitled)")
     nt = ""
     if s.has_notes_slide and s.notes_slide.notes_text_frame is not None:
         nt = s.notes_slide.notes_text_frame.text
