@@ -50,6 +50,6 @@ You are not grading each other; you are expecting each other. **Done:** ☐
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ | ☐ |
 
-## 4. Two sentences of preparation
+## 4. Before Spiritual Styles — the inventory
 
-Before Spiritual Styles, in your journal: "The practice I kept over the break was ________." And: "The one I most want to keep is ________." **Done:** ☐
+Take the inventory from *The 3 Colors of Your Spirituality* online, or find your results from August. Guests take it fresh. Bring what it shows you to Evening 10, Tuesday 26 January. **Done:** ☐
