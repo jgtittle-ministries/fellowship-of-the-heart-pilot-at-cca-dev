@@ -40,7 +40,7 @@
 
 ## The homework handout
 
-The Evening 9 sheet, with its companion page "Heart Bible Study, What Each Step Is For": week one, daily PROAPT with tonight's Tell sentence in view; the end-of-week-one check-in; week two, one Heart Bible Study at the family table, a teen leading, on 1 Samuel 3:11–21 or a passage of the family's choosing; and, before Spiritual Styles, the inventory taken online, or the August results.
+The Evening 9 sheet, with its companion page "Heart Bible Study, What Each Step Is For": week one, daily PROAPT with tonight's Tell sentence in view; the end-of-week-one check-in; week two, one Heart Bible Study at the family table, a teen leading, on 1 Samuel 3:11–21 or a passage of the family's choosing; and, before Spiritual Styles, the inventory taken online, or the results from before.
 
 ## Watch-fors
 

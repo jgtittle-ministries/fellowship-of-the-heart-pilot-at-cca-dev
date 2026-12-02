@@ -96,7 +96,8 @@ needed: they would ask at home what the dinner has just asked.
   comes first at the table; if the meal runs long, the silent place moves
   again rather than being squeezed.
 - **Evening 9 take-home:** the two journal sentences give way to the
-  Spiritual Styles inventory, taken online or the August results.
+  Spiritual Styles inventory, taken online or "your results from before"
+  (John's light edit, the same day; the run sheet and deck notes match).
 - **Evening 10 page and The Whole Road:** Spiritual Styles finishes The
   Return's work with the tally from Evening 9's dinner, and the restart.
 - **Evening 8 page:** the send-off and the leads' notes now point to

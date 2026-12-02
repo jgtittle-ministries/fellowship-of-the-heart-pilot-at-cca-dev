@@ -168,7 +168,7 @@ The protocol behind tonight is *Intentional Journey of the Heart*, Volume 5, [A2
   on 1 Samuel 3:11–21 or a passage you choose. Three readings, the images,
   same and different, one sentence each.
 - **Before Spiritual Styles:** the inventory from *The 3 Colors of Your
-  Spirituality*, taken online, or your results from August. Guests take it
+  Spirituality*, taken online, or your results from before. Guests take it
   fresh.
 
 *Further up and further in.*
