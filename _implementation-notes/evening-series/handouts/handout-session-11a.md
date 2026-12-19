@@ -52,4 +52,6 @@ You are not grading each other; you are expecting each other. **Done:** ☐
 
 ## 4. Before Spiritual Styles — the inventory
 
-Take the inventory from *The 3 Colors of Your Spirituality* online, or find your results from before. Guests take it fresh. Bring what it shows you to Evening 10, Tuesday 26 January. **Done:** ☐
+Take the inventory from *The 3 Colors of Your Spirituality* online, or find your results from before. Guests take it fresh. The test has moved and is now called the Passion Test. Go to **ncd.life/en/character/passion** and choose “Take the Passion Test.” It asks for a free account, so a parent sets one up for anyone under 18.
+
+Bring what it shows you to Evening 10, Tuesday 26 January. If you can’t take it, come anyway. A card that night gives you another way in. **Done:** ☐
