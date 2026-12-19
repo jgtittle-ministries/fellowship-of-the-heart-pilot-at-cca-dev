@@ -259,7 +259,7 @@ Two layers, and the difference between them is load-bearing.
 
 ## Required competencies
 
-Drawing on the Formation Companion framework in Volume 5 (developmental progression with capstone competency of real-time mode-switching among the four traditions: pastoral counseling, spiritual direction, inner healing, and discipleship/coaching — see the [Formation Companion](https://jgtittle-ministries.github.io/Intentional-Journey-of-the-Heart-dev/reader.html#docs%2Fvolume-5-references%2Fthe-formation-companion.md) chapter in IJH Volume 5 for the level definitions and level-to-role mapping), the Companion team should collectively cover the following competencies. Not every individual must hold all of them, but the team must.
+Drawing on the Formation Companion framework in Volume 5 (developmental progression with capstone competency of real-time mode-switching among the four traditions: pastoral counseling, spiritual direction, inner healing, and discipleship/coaching — see the [Formation Companion](https://intentionaljourneyoftheheart.org/reader.html#docs%2Fvolume-5-references%2Fthe-formation-companion.md) chapter in IJH Volume 5 for the level definitions and level-to-role mapping), the Companion team should collectively cover the following competencies. Not every individual must hold all of them, but the team must.
 
 ### Foundational (every Companion)
 

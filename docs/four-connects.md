@@ -94,9 +94,9 @@ The Four Connects is the recommended prequel to all three expressions:
 ## Where to find it
 
 - **The workshop deck** (the six modules, as walked in July 2025):
-  [4Cs — Four Connects (PDF)](https://jgtittle-ministries.github.io/Intentional-Journey-of-the-Heart-dev/docs/volume-5-references/source-pdfs/4cs-four-connects.pdf).
+  [4Cs — Four Connects (PDF)](https://intentionaljourneyoftheheart.org/docs/volume-5-references/source-pdfs/4cs-four-connects.pdf).
 - **The reasoning behind the order**: *Intentional Journey of the Heart*,
-  Volume 2, [Fifth Exploration: The Four Connects](https://jgtittle-ministries.github.io/Intentional-Journey-of-the-Heart-dev/reader.html#docs%2Fvolume-2-knowing-to-doing%2Fexploration-05-four-connects.md).
+  Volume 2, [Fifth Exploration: The Four Connects](https://intentionaljourneyoftheheart.org/reader.html#docs%2Fvolume-2-knowing-to-doing%2Fexploration-05-four-connects.md).
   Its confidence tier there is *Reasonably Inferred*: the two commandments
   are Clearly Taught; the four connections and their order are the inference,
   confirmed by many years of observation and still being tested.

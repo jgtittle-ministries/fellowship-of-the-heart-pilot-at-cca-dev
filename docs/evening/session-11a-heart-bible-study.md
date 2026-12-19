@@ -114,7 +114,7 @@ shortens first; the Tell is never skipped.
 
 ## Heart Bible Study — what each step is for
 
-The protocol behind tonight is *Intentional Journey of the Heart*, Volume 5, [A28 — Heart Bible Study with PROAPT](https://jgtittle-ministries.github.io/Intentional-Journey-of-the-Heart-dev/reader.html#docs%2Fvolume-5-references%2Fa28-heart-bible-study-with-proapt.md).
+The protocol behind tonight is *Intentional Journey of the Heart*, Volume 5, [A28 — Heart Bible Study with PROAPT](https://intentionaljourneyoftheheart.org/reader.html#docs%2Fvolume-5-references%2Fa28-heart-bible-study-with-proapt.md).
 
 | Step | What the room does | Why it matters |
 |---|---|---|

@@ -117,8 +117,8 @@ The test is the curriculum and the leaders, not the participants.
 ## 8. Covering
 
 Living Hope's answer on oversight is expected around September 20. If Ryan
-Hammond accepts, the pilot sits under him as asked. If he declines, John
-proposes that Tom Fremont, the pilot family's father and an elder at the
+accepts, the pilot sits under him as asked. If he declines, John
+proposes that Tom, the pilot family's father and an elder at the
 church, hold the oversight and report his assessment to Ryan. Either way the
 pilot runs covered, with the covering named to everyone in the room.
 
